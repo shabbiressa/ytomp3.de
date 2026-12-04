@@ -1,0 +1,6 @@
+{
+  "name": "Y2MP3",
+  "description": "Free YouTube to MP3 & MP4 converter with instant video search, built-in preview player, and up to 320kbps studio audio conversion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
